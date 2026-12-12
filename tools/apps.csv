@@ -1,0 +1,41 @@
+# komponen (package/activity), glyph, palet  -> tambah baris sendiri, lalu jalankan: python3 tools/generate.py .
+com.android.chrome/com.google.android.apps.chrome.Main,globe,blue
+com.whatsapp/com.whatsapp.Main,chat,green
+com.instagram.android/com.instagram.mainactivity.MainActivity,camera,magenta
+com.facebook.katana/com.facebook.katana.LoginActivity,person,indigo
+com.google.android.youtube/com.google.android.youtube.app.honeycomb.Shell$HomeActivity,play,red
+com.google.android.gm/com.google.android.gm.ConversationListActivityGmail,mail,coral
+com.google.android.apps.maps/com.google.android.maps.MapsActivity,pin,green
+com.google.android.apps.photos/com.google.android.apps.photos.home.HomeActivity,image,yellow
+com.android.vending/com.android.vending.AssetBrowserActivity,play,teal
+com.google.android.googlequicksearchbox/com.google.android.googlequicksearchbox.SearchActivity,search,blue
+com.google.android.dialer/com.google.android.dialer.extensions.GoogleDialtactsActivity,phone,green
+com.google.android.apps.messaging/com.google.android.apps.messaging.ui.ConversationListActivity,chat,sky
+com.google.android.calendar/com.android.calendar.AllInOneActivity,calendar,blue
+com.google.android.deskclock/com.android.deskclock.DeskClock,clock,orange
+com.google.android.contacts/com.android.contacts.activities.PeopleActivity,person,sky
+com.android.settings/com.android.settings.Settings,bolt,slate
+com.google.android.apps.docs/com.google.android.apps.docs.app.NewMainProxyActivity,folder,blue
+com.spotify.music/com.spotify.music.MainActivity,note,green
+com.zhiliaoapp.musically/com.ss.android.ugc.aweme.splash.SplashActivity,note,graphite
+org.telegram.messenger/org.telegram.ui.LaunchActivity,chat,sky
+com.twitter.android/com.twitter.android.StartActivity,chat,graphite
+com.netflix.mediaclient/com.netflix.mediaclient.ui.launch.UIWebViewActivity,play,red
+com.discord/com.discord.app.AppActivity$Main,game,indigo
+com.snapchat.android/com.snap.mushroom.MainActivity,camera,yellow
+com.shopee.id/com.shopee.app.ui.home.HomeActivity_,cart,orange
+com.tokopedia.tkpd/com.tokopedia.navigation.presentation.activity.MainParentActivity,cart,green
+# --- sistem AOSP / umum (otomatis pilih glyph) ---
+com.android.camera2/com.android.camera.CameraLauncher
+com.android.gallery3d/com.android.gallery3d.app.GalleryActivity
+com.android.calculator2/com.android.calculator2.Calculator,bolt,orange
+com.android.deskclock/com.android.deskclock.DeskClock
+com.android.contacts/com.android.contacts.activities.PeopleActivity
+com.android.dialer/com.android.dialer.DialtactsActivity
+com.android.mms/com.android.mms.ui.ConversationList
+com.android.calendar/com.android.calendar.AllInOneActivity
+com.android.documentsui/com.android.documentsui.files.FilesActivity
+com.sec.android.app.camera/com.sec.android.app.camera.Camera
+com.samsung.android.dialer/com.samsung.android.dialer.DialtactsActivity
+com.samsung.android.messaging/com.android.mms.ui.ConversationComposer
+# --- TIPS: tempel hasil tombol "Salin daftar aplikasi" dari app di bawah ini, 1 baris per app ---
